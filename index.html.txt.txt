@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Authentication Audit Report</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>🔐 Secure Authentication Audit Report</h1>
+        <p>Evaluating authentication security using industry best practices.</p>
+    </header>
+
+    <section class="summary">
+
+        <div class="card">
+            <h2>Audit Overview</h2>
+
+            <p>
+                This report evaluates the authentication security of a sample web application.
+                The assessment focuses on password security, session management,
+                multi-factor authentication, encryption, and protection against common attacks.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Security Score</h2>
+
+            <h1 class="score">85%</h1>
+
+            <p>Overall authentication posture is Good.</p>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2 class="heading">Authentication Checklist</h2>
+
+        <div class="grid">
+
+            <div class="card success">
+                ✅ HTTPS Enabled
+            </div>
+
+            <div class="card success">
+                ✅ Password Hashing
+            </div>
+
+            <div class="card success">
+                ✅ Secure Cookies
+            </div>
+
+            <div class="card success">
+                ✅ Session Timeout
+            </div>
+
+            <div class="card success">
+                ✅ Strong Password Policy
+            </div>
+
+            <div class="card warning">
+                ⚠ Missing Multi-Factor Authentication
+            </div>
+
+            <div class="card warning">
+                ⚠ No Login Rate Limiting
+            </div>
+
+            <div class="card warning">
+                ⚠ Weak Password Recovery Controls
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2 class="heading">Risk Assessment</h2>
+
+        <table>
+
+            <tr>
+                <th>Finding</th>
+                <th>Severity</th>
+            </tr>
+
+            <tr>
+                <td>Missing Multi-Factor Authentication</td>
+                <td class="high">High</td>
+            </tr>
+
+            <tr>
+                <td>No Login Rate Limiting</td>
+                <td class="medium">Medium</td>
+            </tr>
+
+            <tr>
+                <td>Weak Password Recovery</td>
+                <td class="medium">Medium</td>
+            </tr>
+
+            <tr>
+                <td>HTTPS Enabled</td>
+                <td class="low">Low Risk</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <section>
+
+        <h2 class="heading">Recommendations</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                🔹 Enable Multi-Factor Authentication (MFA)
+            </div>
+
+            <div class="card">
+                🔹 Implement Login Rate Limiting
+            </div>
+
+            <div class="card">
+                🔹 Enforce Strong Password Policies
+            </div>
+
+            <div class="card">
+                🔹 Improve Password Reset Verification
+            </div>
+
+            <div class="card">
+                🔹 Monitor Authentication Logs
+            </div>
+
+            <div class="card">
+                🔹 Conduct Regular Security Audits
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>
+            Secure Authentication Audit Report <br>
+            Created for Cyber Security Internship
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
