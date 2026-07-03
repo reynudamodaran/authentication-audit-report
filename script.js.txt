@@ -1,0 +1,28 @@
+// Secure Authentication Audit Report
+// Cyber Security Internship Project
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    console.log("Secure Authentication Audit Report Loaded Successfully!");
+
+    const score = document.querySelector(".score");
+
+    score.style.opacity = "0";
+
+    setTimeout(() => {
+        score.style.transition = "1s";
+        score.style.opacity = "1";
+        score.style.transform = "scale(1.1)";
+    }, 500);
+
+    setTimeout(() => {
+        score.style.transform = "scale(1)";
+    }, 1200);
+
+});
+
+const footer = document.querySelector("footer p");
+
+const today = new Date();
+
+footer.innerHTML += `<br><br>Audit Generated: ${today.toDateString()}`;
